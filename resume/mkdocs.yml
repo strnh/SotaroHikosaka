@@ -1,4 +1,36 @@
-site_name: resume
-  
-theme: 
+site_name: 職務経歴書
+use_directory_urls: false
+
+theme:
   name: material
+  features:
+     - navigation.instant
+  icon:
+    annotation: material/arrow-right-circle 
+
+
+plugins:
+
+   - mermaid2
+   - mermaid-to-svg:
+   - to-pdf:
+       enable_if_env: ENABLE_PDF_EXPORT
+
+
+markdown_extensions:
+  - tables
+  - footnotes:
+  - admonition
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid_custom
+
+extra_css:
+  - https://unpkg.com/mermaid/dist/mermaid.css
+  - css/extra.css
+
+extra_javascript:
+  - https://unpkg.com/mermaid/dist/mermaid.min.js
+

@@ -16,7 +16,8 @@
 * 1993/4 有限会社め組：　直接雇用：事務関連処理・受託業務・潜水士業務ほか
 * 1996〜1999 檜伸図書株式会社/w-ing.or.jp のインフラ管理受託
 * 2001/2 同・退社
-* 2001/3〜現在 有限会社クルー：直接雇用：受託システム開発・監理・インフラ管理
+* 2001/3〜2025/5 有限会社クルー：直接雇用：受託システム開発・監理・インフラ管理
+* 2025/5〜現在　個人事業主
 
 ## 技術スタック
 
@@ -88,14 +89,13 @@ i
 
 ### いま一番没頭しているもの:
 
+* Claude Code の業務システムへの導入(個人研究)
 * Codex を claude code と同等に使えるようにする　(新しいバージョンがFreeBSDサーバ上で使えるのが大きい)
 * [スキル関連](https://zenn.dev/hikosakasohtaro/articles/20260613_codex_personal_skills)
 
-### やや冷めたもの
+### 研究途上
 
-* LLM([llama.cpp](https://qiita.com/search?sort=&q=user%3Astrnh+llama)/ollama の実用化に対する調査)
-* Python/ES/tsx 
-
+* Ollama / LLM([llama.cpp](https://qiita.com/search?sort=&q=user%3Astrnh+llama)/ollama .. DGXほしい) 
 
 ## 就業条件
 
@@ -103,5 +103,7 @@ i
 
 ## その他
 
+* 30年前 lisp使えないヘボemacs使い　⇒ 今は（あまり使いこなせていないが) vi でないとまごつく(nanoは苦手)
+* アマチュアオーケストラにチェロ弾きとして過去に所属。現在はSNSを通じて知己を得たメンバーからの紹介エキストラとしての演奏が主。
 * 地球環境に優しい移動手段の自転車利用シフト
 * ロードバイク趣味: <a href="https://www.strava.com/athletes/105395662">Strava</a>
